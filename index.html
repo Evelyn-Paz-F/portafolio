@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Metadatos -->
+    <meta charset="UTF-8">
+    <meta name="author" content="Evelyn Paz Fernández">
+    <meta name="description" content="Portafolio de desarrollo web de Evelyn Paz">
+    <meta name="keywords" content="HTML, CSS, Javascript, PHP">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS -->
+    <link rel="icon" type="image/x-icon" href="imagenes/gnome.png">
+    <!-- Favicon -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap" rel="stylesheet">
+ <!-- Titulo -->
+    <title>Evelyn Paz Fernandez| Ingeniera de Datos, ETL y análisis</title>
+</head>
+<body>
+<!-- Barra de navegacion -->
+<nav class="navbar navbar-expand-md bg-body-secondary">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbar-toggler">
+            <a class="navbar-brand" href="#">
+                <img src="imagenes/gnome.png" width="50" alt="Logo de la pagina web">
+            </a>
+            <ul class="navbar-nav  d-flex justify-content-center align-items-center">
+            <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#sobre-mi">Sobre mí</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#experiencia">Experiencia</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#proyecto">Proyectos</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#cursos">Cursos</a>
+            </li> 
+            <li class="nav-item">
+                <a class="nav-link" href="#contacto">Contacto</a>
+            </li>
+            </ul>
+        </div>
+    </div>
+</nav>  
+
+<!-- Seccion hero -->
+<section class="hero align-items-stretch">
+    <div class="hero-principal d-flex flex-column justify-content-content align-items-center">
+        <img class="hero-imagen-evelyn rounded-circle"  src="imagenes/evelyn-foto.jpeg"   alt="Foto de Evelyn">
+        <h1>Hola soy Evelyn Paz</h1>
+        <h2>Ingeniería de Datos | ETL, Big Data y Análisis de Información</h2>
+    </div>
+    <div class="hero-inferior">
+        <img class="hero-inferior-imagen img-fluid" src="imagenes/py-sql.png" alt="Logos python y SQL">
+    </div>
+</section>
+<!--Sobre mi-->
+<section id="sobre-mi" class="sobre-mi seccion-oscura">
+    <div class="contenedor">
+        <h2 class="seccion-titulo">Conoce a Evelyn Paz</h2>
+        <p class="seccion-texto">  Soy Ingeniera de Datos Junior con experiencia en procesamiento, integración y análisis de información. Trabajo con Python para desarrollar pipelines ETL, limpieza de datos y automatización de procesos. He implementado soluciones en AWS (S3, Glue, Athena) y herramientas de visualización como QuickSight, convirtiendo datos crudos en información valiosa para la toma de decisiones.</p>
+    </div>
+</section>
+
+<!--Experiencia-->
+<section id="experiencia" class="experiencia seccion-clara">
+    <div class="container text-center">
+        <div class="row">
+          <!--Desarrollo-->
+          <div class="columna col-12 col-md-4">
+                <i class="bi bi-laptop"></i>
+                <p class="experiencia-titulo">Ingeniera de Datos</p>
+                <p>Diseño y desarrollo de procesos ETL para integrar, limpiar y transformar datos. Experiencia en Python (Pandas, Numpy, PySpark, Boto3, Awsrangler), AWS S3, Glue, Lambda, Athena y Quicksight. </p>
+                <div class="badges-contenedor">
+                    <span class="badge text-bg-primary">Python</span>
+                    <span class="badge text-bg-primary">SQL</span>
+                    <span class="badge text-bg-primary">AWS Glue</span> 
+                    <span class="badge text-bg-primary">AWS Lambda</span> 
+                    <span class="badge text-bg-primary">AWS Athena</span> 
+                </div>
+          </div>
+           <!--Articulos-->
+           <div class="columna col-12 col-md-4">
+            <i class="bi bi-laptop"></i>
+            <p class="experiencia-titulo">Mentor</p>
+            <p>Colaboración en proyectos formativos, guiando a estudiantes en conceptos de programación, desarrollo de nuevas tecnologías e innovación digital, fomentando el pensamiento crítico y la autonomía técnica. </p>
+            <div class="badges-contenedor">
+                <span class="badge text-bg-primary">Mentoría</span>
+                <span class="badge text-bg-primary">Comunicación</span>
+                <span class="badge text-bg-primary">Trabajo en equipo</span> 
+            </div>
+           </div>
+            <!--Estudiante-->
+           <div class="columna col-12 col-md-4">
+            <i class="bi bi-laptop"></i>
+            <p class="experiencia-titulo">Aprendizaje continuo</p>
+            <p>Capacitación constante en herramientas de datos, Python avanzado, SQL avanzado, arquitecturas en la nube y análisis de información.</p>
+            <div class="badges-contenedor">
+                <span class="badge text-bg-primary">Big Data</span>
+                <span class="badge text-bg-primary">AWS</span>
+                <span class="badge text-bg-primary">GCP</span> 
+                <span class="badge text-bg-primary">ETL/ELT</span> 
+                <span class="badge text-bg-primary">Data Lake</span> 
+                <span class="badge text-bg-primary">Data Warehouse</span>  
+            </div>
+           </div>
+        </div>
+
+    </div>
+
+</section>
+<!--Proyectos-->
+<section id="proyecto" class="proyectos-recientes seccion-clara d-flex flex-column">
+    <h2  class="seccion-titulo texto-negro">Mis proyectos</h2>
+    <h3 class="seccion-descripcion">Proyectos básicos, prácticos y efectivos: pensados para aprender y aplicar conceptos.</h3>
+    <!--Galeria de proyectos-->
+    <div class="container text-center proyectos-contenedor">
+        <div class="row">
+            <!--Proyecyo 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="proyecto">
+                    <img src="imagenes/codigoQR.jpg" alt="Proyecto 1">
+                    <div class="overlay">
+                        <p>Limpieza y Validación</p>
+                        <div class="iconos-contenedor">
+                            <a href="https://github.com/Evelyn-Paz-F/EJER_TEC_1" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+              <!--Proyecyo 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="proyecto">
+                    <img src="imagenes/grafico.jpg" alt="Proyecto 1">
+                    <div class="overlay">
+                        <p>Creación, limpeza y validación</p>
+                        <div class="iconos-contenedor">
+                            <a href="https://github.com/Evelyn-Paz-F/pipeline-limpieza-datos-python" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+              <!--Proyecyo 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="proyecto">
+                    <img src="imagenes/laptop.jpg"Proyecto 1">
+                    <div class="overlay">
+                        <p>Proyecto Arriendo en SQL</p>
+                        <div class="iconos-contenedor">
+                            <a href="https://github.com/Evelyn-Paz-F/proyecto_Arriendo" target="_blank" rel="noopener noreferrer">
+                                <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a href="https://github.com/Evelyn-Paz-F" target="_blank" rel="noopener noreferrer">
+        <button type="button" class="btn btn-info">
+            Ver mas proyectos
+            <i class="bi bi-arrow-right-circle-fill"></i>
+        </button>
+    </a>
+</section>
+<!-- Cursos --> 
+<section id= "cursos" class="articulos justify-content-start">
+    <h2 class="seccion-titulo texto-negro">Cursos</h2>
+    <div class="card">
+        <div class="card-header">
+          Cursos realizados
+        </div>
+        <ul class="list-group list-group-flush">
+            <a href="https://github.com/Evelyn-Paz-F/PHP" target="_blank" rel="noopener noreferrer">
+                <li class="list-group-item">Ejercicios y curso completo de PHP</li>
+            </a>
+            <a href="https://github.com/Evelyn-Paz-F/Curso_JAVA" target="_blank" rel="noopener noreferrer">
+                <li class="list-group-item">Curso básico en Java</li>
+            </a>
+            <a href="https://github.com/Evelyn-Paz-F/Curso_Python_Jupyter" target="_blank" rel="noopener noreferrer">
+                <li class="list-group-item">Introduccion a Data Analysis en Python</li>
+            </a>
+         
+          
+        </ul>
+      </div>
+
+      <a href="https://github.com/Evelyn-Paz-F" target="_blank" rel="noopener noreferrer">
+        <button type="button" class="btn btn-info">
+            Ver mas cursos
+            <i class="bi bi-arrow-right-circle-fill"></i>
+        </button>
+    </a>
+
+    </button>
+
+</section>
+
+   <!-- Sección de Contacto -->
+<section id="contacto" class="seccion-oscura contacto">
+    <div class="contenedor">
+        <h2 class="seccion-titulo">Contacto</h2>
+        <p class="seccion-descripcion">Puedes encontrarme en mis redes profesionales:</p>
+        
+        <div class="iconos-contacto">
+            <a href="https://www.linkedin.com/in/evelynpazfernandez/" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Evelyn-Paz-F" target="_blank" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" 
+    integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>  
+</body>
+</html>
